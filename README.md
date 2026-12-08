@@ -88,17 +88,6 @@
 | Trip Planner | Multi-agent AI travel planner |
 | Portfolio | Bilingual personal developer website |
 
----
-
-## GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Javisen-Pillay&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Javisen-Pillay&layout=compact&theme=tokyonight" />
-</p>
 
 <!--
 **Javisen-Pillay/Javisen-Pillay** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
