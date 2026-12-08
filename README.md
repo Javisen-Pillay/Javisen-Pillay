@@ -78,15 +78,6 @@
   </tr>
 </table>
 
----
-
-## Featured Projects
-
-| Project | Description |
-| --- | --- |
-| PaperTrail | AI-powered document application |
-| Trip Planner | Multi-agent AI travel planner |
-| Portfolio | Bilingual personal developer website |
 
 
 <!--
