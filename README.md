@@ -1,5 +1,3 @@
-## Hi there 👋
-
 
 <p align="center">
   <img src="./Art%20Pixel%20GIF.gif" width="100%" />
