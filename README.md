@@ -2,7 +2,7 @@
 
 
 <p align="center">
-  <img src="./banner.gif" width="100%" />
+  <img src="./Art%20Pixel%20GIF.gif" width="100%" />
 </p>
 
 # Hey, I'm Javisen 👋
