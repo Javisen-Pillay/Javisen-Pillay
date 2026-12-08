@@ -72,9 +72,6 @@
     <td align="center">
       <img src="https://skillicons.dev/icons?i=dotnet" />
     </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=visualstudio" />
-    </td>
   </tr>
 </table>
 
